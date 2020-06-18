@@ -67,4 +67,4 @@ Clone repository: `git clone https://github.com/ISISSoftwareServices/Autoreducti
 
 ### Setup Containerised Database
 Follow instructions within repository located here (note you will need to add sudo to each command):
-* `database_containerisation/README.md`
+* `database_containerisation/README.md` - (Please note that when running docker commands on SCD Cloud, you may need to add sudo)
