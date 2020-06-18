@@ -5,7 +5,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Database](https://github.com/ISISSoftwareServices/AutoreductionMonitor/wiki/Database)
 
 ## Containerisation
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Containerisation](https://github.com/ISISSoftwareServices/AutoreductionMonitor/wiki/Containerisation)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Overview](https://github.com/ISISSoftwareServices/AutoreductionMonitor/wiki/Containerisation_overview)
 
