@@ -4,7 +4,7 @@ Welcome to the AutoreductionMonitor wiki!
 
 This service is visible only within the ISIS facility.
 
-The [AutoreductionMonitor](https://github.com/ISISSoftwareServices/AutoreductionMonitor) is a package for internal use only, to collect and persistently store data collected out the system state and performance of Autoreduction. 
+The [AutoreductionMonitor](https://github.com/ISISSoftwareServices/AutoreductionMonitor) is a package for internal use only, to collect and persistently store data collected about the system state and performance of Autoreduction. 
 
 This package helps highlight how Autoreductions performance changes over time.
 
