@@ -1,6 +1,6 @@
 # Containerisation of MySQL Database
 
-This document details the containerisation of  Mysql Database both locally and on the SCD Cloud
+This document details the containerisation of a Mysql Database both locally and on the SCD Cloud for Monitoring the State of Autoreduction
 
 
 ## Locally
