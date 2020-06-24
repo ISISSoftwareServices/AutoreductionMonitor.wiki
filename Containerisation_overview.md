@@ -1,4 +1,4 @@
-This Section of the Wiki details the Installation and setup of a MySQL database within a Docker container both Locally and on [SCD Cloud Services](https://openstack.stfc.ac.uk/auth/login/?next=/); External access to the database and testing. 
+This Section of the Wiki details the Installation and setup of a [MySQL database](https://www.mysql.com/) within a [Docker container](https://www.docker.com/) both Locally and on [SCD Cloud Services](https://openstack.stfc.ac.uk/auth/login/?next=/); External access to the database and testing. 
 
 There are many benefits to containerising a database. The most significant being that it compartmentalises the database. This allows for easier upgrading and migrations of the database. 
 
