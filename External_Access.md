@@ -1,3 +1,5 @@
+This page details external access to containerised system monitoring database on a remote host. 
+
 ## MySQL Workbench
 To connect to the containerised databased from MySQL Workbench, please follow the below instructions:
 
